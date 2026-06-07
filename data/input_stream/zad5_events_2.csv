@@ -1,0 +1,3 @@
+event_time,user_id,category,amount,status
+2026-05-01 10:25:00,u005,books,10.00,paid
+2026-05-01 10:26:00,u006,electronics,20.00,paid

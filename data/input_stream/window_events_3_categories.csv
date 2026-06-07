@@ -1,0 +1,5 @@
+event_time,user_id,category,amount,status
+2026-05-01 10:11:00,u007,books,5.00,paid
+2026-05-01 10:12:00,u008,electronics,1000.00,paid
+2026-05-01 10:13:00,u009,clothes,45.50,paid
+2026-05-01 10:14:00,u010,grocery,12.75,paid
